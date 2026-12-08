@@ -5,4 +5,6 @@ data/*.csv
 genoscope-react/node_modules/
 genoscope-react/dist/
 /data
-mega_6_organisms_1.5M
+mega_6_organisms_1.5M.csv
+data_download.py
+mega_6_organisms_300k.csv
