@@ -24,3 +24,73 @@
 .base-pair circle{transition:r .16s ease,stroke .16s ease,stroke-width .16s ease}
 .locus-handle circle{transition:r .14s ease,filter .14s ease}
 .locus-handle:hover circle{r:20;filter:drop-shadow(0 4px 4px #2458422c)}
+
+/* Readability pass: larger type across every GenoScope page */
+body{font-size:15px;line-height:1.65}
+.side-link{font-size:15px}
+.workspace-tag{font-size:10px}
+.nav-group>p,.sidebar-foot{font-size:10px}
+.guide-card>b{font-size:14px}.guide-card p{font-size:12px}.guide-card button{font-size:12px}
+.breadcrumbs{font-size:11px}.breadcrumbs b{font-size:14px}
+.searchbox input{font-size:13px}
+.page-heading p{font-size:15px}
+.eyebrow{font-size:10px;letter-spacing:1.45px}
+.btn-primary,.btn-outline,.btn-quiet{font-size:13px}
+.hero-copy p{font-size:15px;line-height:1.75}
+.hero-footnote{font-size:12px}
+.stat-card span{font-size:12px}.stat-card strong{font-size:23px}.stat-card small{font-size:11px}
+.section-title-row p{font-size:13px}.learning-path-card h3{font-size:16px}.learning-path-card p{font-size:13px}.path-bottom>span:first-child{font-size:10px}
+.feature-card p{font-size:13px}
+.field>span,.range-head label{font-size:12px}.field select{font-size:13px}.range-hint{font-size:11px}
+.panel-head h2{font-size:20px}.panel-head h3{font-size:17px}.panel-head p{font-size:13px}
+.model-disclaimer,.science-note p{font-size:12px;line-height:1.7}
+.result-banner p{font-size:13px}.generation-card h3{font-size:17px}.dist-name,.compact-dist b{font-size:12px}
+.gamete-chip b{font-size:13px}.gamete-chip small{font-size:11px}
+.distribution-label{font-size:13px}
+.atlas-intro p,.glossary-hero p{font-size:14px;line-height:1.7}
+.atlas-search input,.glossary-search input{font-size:13px}
+.atlas-filters button{font-size:11px;padding:8px 11px}
+.organism-count{font-size:10px}.organism-group{font-size:11px}
+.organism-card-copy{padding:17px}
+.common-name{font-size:10px}
+.organism-card h3{font-size:17px}
+.organism-card-copy>p{font-size:13px;line-height:1.7;min-height:82px;color:#66776d}
+.organism-facts span{font-size:9px}.organism-facts b{font-size:11px;line-height:1.5}
+.locus-tags span{font-size:10px;padding:6px 8px}
+.organism-action{height:39px;font-size:12px}
+.atlas-footnote{font-size:11px;line-height:1.65}
+.glossary-top h3{font-size:19px}.glossary-top h3 span{font-size:11px}
+.glossary-term>button{padding:14px 4px}.glossary-term>button b{font-size:14px}.glossary-term>button span{font-size:18px}
+.glossary-term>p{font-size:13px;line-height:1.8;color:#64766b;max-width:720px;margin:0 28px 15px 4px}
+.method-panel h3{font-size:19px}.method-steps b{font-size:13px}.method-steps small{font-size:12px;line-height:1.65}.method-caution b{font-size:13px}.method-caution p{font-size:11px;line-height:1.7}.mini-method ul{font-size:12px;line-height:1.9}
+/* Replace the atlas illustrations with photographic organism references. */
+.organism-illustration{height:150px;background:#edf2eb;display:block;margin-top:12px;position:relative;overflow:hidden}
+.organism-illustration:before,.organism-illustration:after{display:none}
+.organism-illustration img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 45%;transition:transform .45s ease}
+.organism-card:hover .organism-illustration img{transform:scale(1.045)}
+.organism-illustration:after{content:'';display:block;position:absolute;inset:auto 0 0;height:48px;width:auto;border:0;border-radius:0;background:linear-gradient(transparent,rgba(15,34,25,.42));pointer-events:none}
+.image-caption{position:absolute;z-index:2;right:12px;bottom:9px;color:#fff;font-size:10px;font-weight:700;letter-spacing:.2px;text-shadow:0 1px 4px #14251c}
+@media(max-width:650px){
+  .page-heading p{font-size:13px}.hero-copy p{font-size:13px}.stat-card span{font-size:10px}.stat-card small{font-size:10px}
+  .learning-path-card h3{font-size:13px}.learning-path-card p{font-size:11px}
+  .organism-illustration{height:175px}.organism-card-copy>p{font-size:13px;min-height:0}
+  .organism-card h3{font-size:18px}.organism-facts b{font-size:11px}
+  .glossary-term>button b{font-size:14px}.glossary-term>p{font-size:13px}
+  .atlas-intro p,.glossary-hero p{font-size:12px}
+}
+
+/* Global search: live, categorized results across lessons, organisms and glossary */
+.searchbox-wrap{position:relative;width:300px;max-width:42vw}
+.searchbox-wrap .searchbox{width:100%}
+.searchbox{position:relative}
+.search-clear{border:0;background:transparent;color:#829188;display:grid;place-items:center;padding:2px;cursor:pointer}
+.search-results{position:absolute;top:calc(100% + 9px);right:0;width:min(440px,calc(100vw - 28px));max-height:430px;overflow:auto;background:#fffefa;border:1px solid #dfe7dd;border-radius:13px;box-shadow:0 18px 45px #173b2b20;padding:7px;z-index:60}
+.search-results>button{display:flex;width:100%;align-items:center;gap:10px;border:0;background:transparent;text-align:left;padding:10px;border-radius:8px;cursor:pointer;color:#29483d}
+.search-results>button:hover,.search-results>button:focus-visible{background:#edf4ed;outline:0}
+.search-result-icon{width:29px;height:29px;flex:0 0 29px;border-radius:8px;background:#eaf2e9;color:#427665;display:grid;place-items:center}
+.search-result-copy{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.search-result-copy b{font-size:13px;font-weight:700}
+.search-result-copy small{font-size:11px;color:#78877e;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.search-results em{font-style:normal;font-size:9px;color:#72877b;background:#f2f5ef;border-radius:5px;padding:4px 6px;white-space:nowrap}
+.search-no-results{padding:17px 12px;color:#748279;font-size:12px}
+@media(max-width:650px){.searchbox-wrap{width:38px;max-width:none}.searchbox-wrap .searchbox{width:38px}.searchbox-wrap .searchbox input,.searchbox-wrap .searchbox kbd{display:none}.search-results{right:-42px;top:calc(100% + 12px)}}

@@ -1,36 +1,36 @@
 export const organisms = [
   {
-    id: 'pea', name: 'Pisum sativum', common: 'Garden pea', group: 'Flowering plant', icon: '🌱', chromosome: '2n = 14 · 7 pairs', system: 'Hermaphroditic flowers', loci: ['Seed shape · R/r', 'Seed colour · Y/y'],
+    id: 'pea', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pisum%20sativum.jpg?width=1200', name: 'Pisum sativum', common: 'Garden pea', group: 'Flowering plant', icon: '🌱', chromosome: '2n = 14 · 7 pairs', system: 'Hermaphroditic flowers', loci: ['Seed shape · R/r', 'Seed colour · Y/y'],
     description: 'The classic organism used by Gregor Mendel. Clear contrasting traits and self-fertilising flowers made inheritance patterns easier to follow.',
     traits: ['Round / wrinkled seeds', 'Yellow / green seeds'], genes: [['R','r'],['Y','y']], defaults: [['R','r'],['Y','y']], temperature: 22,
     example: 'A dihybrid self-cross of RrYy × RrYy gives the familiar 9 : 3 : 3 : 1 ratio when loci assort independently.'
   },
   {
-    id: 'drosophila', name: 'Drosophila melanogaster', common: 'Fruit fly', group: 'Insect', icon: '🪰', chromosome: '2n = 8 · 4 pairs', system: 'XY sex determination', loci: ['Body colour · Y+/y', 'Eye colour · W+/w'],
+    id: 'drosophila', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Drosphila%20melanogaster.jpg?width=1200', name: 'Drosophila melanogaster', common: 'Fruit fly', group: 'Insect', icon: '🪰', chromosome: '2n = 8 · 4 pairs', system: 'XY sex determination', loci: ['Body colour · Y+/y', 'Eye colour · W+/w'],
     description: 'A major genetics model with a short generation time and giant polytene chromosomes in larval salivary glands.',
     traits: ['Tan / yellow body', 'Red / white eyes'], genes: [['Y+','y'],['W+','w']], defaults: [['Y+','y'],['W+','w']], temperature: 25,
     example: 'The white-eye locus is X-linked. This simplified two-locus panel is an autosomal probability illustration; real sex-linked crosses require sex-specific gamete logic.'
   },
   {
-    id: 'mouse', name: 'Mus musculus', common: 'House mouse', group: 'Mammal', icon: '🐁', chromosome: '2n = 40 · 20 pairs', system: 'XY sex determination', loci: ['Coat pattern · A/a', 'Pigment · C/c'],
+    id: 'mouse', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/House%20mouse%20%28Mus%20musculus%29%202745.jpg?width=1200', name: 'Mus musculus', common: 'House mouse', group: 'Mammal', icon: '🐁', chromosome: '2n = 40 · 20 pairs', system: 'XY sex determination', loci: ['Coat pattern · A/a', 'Pigment · C/c'],
     description: 'Mice are widely used to study mammalian development, physiology and gene function, including pigmentation pathways.',
     traits: ['Agouti / black coat', 'Pigmented / albino'], genes: [['A','a'],['C','c']], defaults: [['A','a'],['C','c']], temperature: 24,
     example: 'In a classic recessive epistasis model, cc prevents pigment formation and masks the effect of the A/a coat-pattern locus, producing a 9 : 3 : 4 ratio.'
   },
   {
-    id: 'human', name: 'Homo sapiens', common: 'Human', group: 'Primate', icon: '🧑', chromosome: '2n = 46 · 23 pairs', system: 'Usually XX / XY', loci: ['ABO · Iᴬ/Iᴮ/i', 'Illustrative second locus'],
+    id: 'human', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1200&q=85', name: 'Homo sapiens', common: 'Human', group: 'Primate', icon: '🧑', chromosome: '2n = 46 · 23 pairs', system: 'Usually XX / XY', loci: ['ABO · Iᴬ/Iᴮ/i', 'Illustrative second locus'],
     description: 'Human genetics includes multiple allele systems, codominance, sex-linked traits, polygenic traits and strong environmental contributions.',
     traits: ['ABO blood groups', 'Inherited variation'], genes: [['IA','i'],['IB','i']], defaults: [['IA','i'],['IB','i']], temperature: 37,
     example: 'Iᴬ and Iᴮ are codominant; both are expressed in the AB blood group. The i allele is recessive to either.'
   },
   {
-    id: 'zebrafish', name: 'Danio rerio', common: 'Zebrafish', group: 'Aquatic vertebrate', icon: '🐟', chromosome: '2n = 50 · 25 pairs', system: 'Polygenic / complex', loci: ['Pigmentation · +/b1', 'Fin form · Lof/+'],
+    id: 'zebrafish', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Danio%20rerio.JPG?width=1200', name: 'Danio rerio', common: 'Zebrafish', group: 'Aquatic vertebrate', icon: '🐟', chromosome: '2n = 50 · 25 pairs', system: 'Polygenic / complex', loci: ['Pigmentation · +/b1', 'Fin form · Lof/+'],
     description: 'Transparent embryos, rapid development and conserved vertebrate pathways make zebrafish useful in developmental genetics.',
     traits: ['Dark / golden pigment', 'Long / normal fins'], genes: [['+','b1'],['Lof','+']], defaults: [['+','b1'],['Lof','+']], temperature: 28,
     example: 'Pigmentation and fin development can involve several genes and regulatory pathways; the two-locus view is deliberately simplified.'
   },
   {
-    id: 'arabidopsis', name: 'Arabidopsis thaliana', common: 'Thale cress', group: 'Model plant', icon: '🌿', chromosome: '2n = 10 · 5 pairs', system: 'Self-compatible flowers', loci: ['Trichomes · GL1/gl1', 'Flowering · FRI/fri'],
+    id: 'arabidopsis', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Arabidopsisthaliana.JPG?width=1200', name: 'Arabidopsis thaliana', common: 'Thale cress', group: 'Model plant', icon: '🌿', chromosome: '2n = 10 · 5 pairs', system: 'Self-compatible flowers', loci: ['Trichomes · GL1/gl1', 'Flowering · FRI/fri'],
     description: 'A compact, fast-growing plant model used to investigate plant development, flowering time and gene regulation.',
     traits: ['Leaf hairs / smooth leaves', 'Flowering-time variation'], genes: [['GL1','gl1'],['FRI','fri']], defaults: [['GL1','gl1'],['FRI','fri']], temperature: 21,
     example: 'The GL1 gene is involved in trichome development. Flowering time is affected by multiple genes and environmental cues such as vernalisation.'
