@@ -1,0 +1,25 @@
+{
+  "model_version": "2.0.0-heavy-ensemble",
+  "training_rows": 1275000,
+  "training_minutes": 6.3,
+  "validation_accuracy": 1.0,
+  "features": [
+    "species",
+    "sex",
+    "locus_1",
+    "geno_1",
+    "locus_2",
+    "geno_2",
+    "puff_activity_1",
+    "puff_activity_2",
+    "temperature_c"
+  ],
+  "species_supported": [
+    "Arabidopsis thaliana",
+    "Danio rerio",
+    "Drosophila melanogaster",
+    "Homo sapiens",
+    "Mus musculus",
+    "Pisum sativum"
+  ]
+}
